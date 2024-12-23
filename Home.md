@@ -2,7 +2,7 @@ Welcome to the ST-Character-Maker wiki!
 
 Installation guide.
 
-1. Install [SillyTavern](https://github.com/SillyTavern/SillyTavern?tab=readme-ov-file#-installation) (I would recommend installing it with [Pinokio](https://pinokio.computer) a one click installer for installing and running AI Apps) LLM Backend is up to you but i would recommend [TabbyAPI](https://github.com/theroyallab/tabbyAPI)(Can be installed and run from Pinokio using a Community scripts (made by me) with the [IceSakeRP-7b-8bpw-exl2](https://huggingface.co/icefog72/IceSakeRP-7b-8bpw-exl2) model (ca 9gb VRam) or a smaller bpw(Smaller bpw uses less VRam but the quality of the answers will probably suffer) model)
+1. Install [SillyTavern](https://github.com/SillyTavern/SillyTavern?tab=readme-ov-file#-installation) (I would recommend installing it with [Pinokio](https://pinokio.computer) a one click installer for installing and running AI Apps) LLM Backend is up to you but i would recommend [TabbyAPI](https://github.com/theroyallab/tabbyAPI)(Can be installed and run from Pinokio using a Community scripts (made by me) with the [IceSakeRP-7b-8bpw-exl2](https://huggingface.co/icefog72/IceSakeRP-7b-8bpw-exl2) model (ca 9gb VRam) or a smaller bpw model(Smaller bpw uses less VRam but the quality of the answers will probably suffer)
 
 2. Install [LALib](https://github.com/LenAnderson/SillyTavern-LALib) by pressing the `Extensions` button (Image 1).
    Then press the `Install extensions` button (Image 2).
