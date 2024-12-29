@@ -23,7 +23,7 @@ Installation guide.
 > 8. ![](https://github.com/drago87/ST-Character-Maker/blob/main/Install%20instrucktion%20Images/Import%20World%20Info.png)
 
 6. Download the QR buttons from [SillyTavern QR Buttons Github](https://github.com/drago87/ST-Character-Maker/tree/main/Quick%20Reply%20Buttons). You can ignore the `Work In Progress Plain Text` folder if you are not interested in reading the QR button script itself.
-7. Install the QR buttons by first pressing the `Extensions` button (Image 1) then expand the `Quick Reply` tab (Image 9). To import go down to **Edit Quick Replies** and press the `Import quick reply set` button (Making sure the 3 checkboxes are empty) (Image 10). Then to add it so you can use it press the `Add quick reply set` under **Global Quick Reply Sets** (Making sure at lest the `Enable Quick Replies` checkbox is checked) (Image 11).
+7. Install the QR buttons by first pressing the `Extensions` button (Image 1) then expand the `Quick Reply` tab (Image 9). To import go down to **Edit Quick Replies** and press the `Import quick reply set` button (Making sure the 3 checkboxes are empty) (Image 10). Then to add `Character Maker`(or optionally only the `Autorun`) so you can use it press the `Add quick reply set` under **Global Quick Reply Sets** (Making sure at lest the `Enable Quick Replies` checkbox is checked( if you add the `Autorun` one you can have the checkbox empty)) (Image 11).
 Then you need to have `Character Maker` selected with the checkmark to the right checked (Image 12)
 > 9. ![](https://github.com/drago87/ST-Character-Maker/blob/main/Install%20instrucktion%20Images/Quick%20Reply%20Tab.png) 
 > 10. ![](https://github.com/drago87/ST-Character-Maker/blob/main/Install%20instrucktion%20Images/QR%20Import.png)
