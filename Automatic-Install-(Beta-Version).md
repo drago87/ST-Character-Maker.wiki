@@ -10,6 +10,6 @@
 /wait 100|
 /reload-page|
 ```
-[](https://github.com/drago87/ST-Character-Maker/blob/main/Install%20instrucktion%20Images/ST%20Automation.png)
+> 15. ![](https://github.com/drago87/ST-Character-Maker/blob/main/Install%20instrucktion%20Images/ST%20Automation.png)
 
 3.  Follow the Instructions
